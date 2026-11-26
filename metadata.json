@@ -1,0 +1,6 @@
+{
+  "name": "WORDLOCK",
+  "description": "A 3D mechanical combination cylinder word deduction puzzle game with realistic PBR materials, refractive inspection optics, and procedural Web Audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
